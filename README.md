@@ -24,43 +24,43 @@ The repository includes seeded product variants and sample designs for local dev
 
 ## Screenshots
 
-The screenshots below are included in this repository package under `docs/screenshots/`. The paths and filenames in this README match those files exactly.
+The screenshots below are included in this repository package under `screenshots/`. The paths and filenames in this README match those files exactly.
 
 <table>
   <tr>
     <td width="50%">
       <strong>Homepage</strong><br>
-      <img src="docs/screenshots/01-homepage.png" alt="Talal Fantasy homepage" width="100%">
+      <img src="screenshots/01-homepage.png" alt="Talal Fantasy homepage" width="100%">
     </td>
     <td width="50%">
       <strong>Shop catalog</strong><br>
-      <img src="docs/screenshots/02-shop-catalog.png" alt="Product catalog with apparel and accessories" width="100%">
+      <img src="screenshots/02-shop-catalog.png" alt="Product catalog with apparel and accessories" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%">
       <strong>Product customizer</strong><br>
-      <img src="docs/screenshots/03-product-customizer.png" alt="Product customizer with color, size, artwork upload and sample designs" width="100%">
+      <img src="screenshots/03-product-customizer.png" alt="Product customizer with color, size, artwork upload and sample designs" width="100%">
     </td>
     <td width="50%">
       <strong>Print preview and configuration</strong><br>
-      <img src="docs/screenshots/04-customizer-preview.png" alt="Customized garment preview with print settings and quantity" width="100%">
+      <img src="screenshots/04-customizer-preview.png" alt="Customized garment preview with print settings and quantity" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%">
       <strong>Shopping cart</strong><br>
-      <img src="docs/screenshots/05-shopping-cart.png" alt="Shopping cart with configured product and order summary" width="100%">
+      <img src="screenshots/05-shopping-cart.png" alt="Shopping cart with configured product and order summary" width="100%">
     </td>
     <td width="50%">
       <strong>Checkout</strong><br>
-      <img src="docs/screenshots/06-checkout.png" alt="Checkout form with customer and delivery details" width="100%">
+      <img src="screenshots/06-checkout.png" alt="Checkout form with customer and delivery details" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%">
       <strong>Contact page</strong><br>
-      <img src="docs/screenshots/07-contact.png" alt="Contact form and artwork guidance" width="100%">
+      <img src="screenshots/07-contact.png" alt="Contact form and artwork guidance" width="100%">
     </td>
     <td width="50%">
       <strong>Project repository</strong><br>
