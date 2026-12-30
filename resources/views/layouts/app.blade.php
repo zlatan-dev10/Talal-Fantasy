@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'TALAL Fantasy — Hand-Drawn Anime Print-on-Demand')</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/logo.png') }}">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}?v=2">
 
     <!-- Google Fonts: Bangers, Nunito, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
