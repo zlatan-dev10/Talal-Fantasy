@@ -211,7 +211,7 @@
             <!-- Logo -->
             <a href="{{ route('home') }}" class="flex items-center gap-2 group shrink-0">
                 <img
-                    src="{{ asset('images/logo.png') }}"
+                    src="{{ asset('images/favicon.png') }}"
                     alt="TALAL Fantasy logo"
                     class="w-11 h-11 object-contain mix-blend-multiply -rotate-2 group-hover:rotate-6 group-hover:scale-105 transition-transform"
                 />
@@ -302,7 +302,7 @@
             <div>
                 <div class="flex items-center gap-2.5">
                     <img
-                        src="{{ asset('images/logo.png') }}"
+                        src="{{ asset('images/favicon.png') }}"
                         alt="TALAL Fantasy logo"
                         class="w-10 h-10 object-contain rounded-lg bg-[#FFFDF7] p-0.5 -rotate-2"
                     />
