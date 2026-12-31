@@ -62,9 +62,7 @@ The screenshots below are included in this repository package under `screenshots
       <strong>Contact page</strong><br>
       <img src="screenshots/07-contact.png" alt="Contact form and artwork guidance" width="100%">
     </td>
-    <td width="50%">
-      
-    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
