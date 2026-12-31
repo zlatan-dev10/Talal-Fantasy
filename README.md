@@ -63,8 +63,7 @@ The screenshots below are included in this repository package under `screenshots
       <img src="screenshots/07-contact.png" alt="Contact form and artwork guidance" width="100%">
     </td>
     <td width="50%">
-      <strong>Project repository</strong><br>
-      <a href="https://github.com/zlatan-dev10/Talal-Fantasy">View source code on GitHub</a>
+      
     </td>
   </tr>
 </table>
